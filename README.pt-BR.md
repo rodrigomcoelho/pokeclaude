@@ -54,7 +54,7 @@ Testes: `claude plugin test`. Validação: `claude plugin validate .`.
 
 ## Requisitos
 
-- **Sprites** aparecem como imagem no **Ghostty** ou **kitty**. Nos demais terminais (inclusive tmux e Herdr) são desenhados em pixel art; o app desktop mostra um selo de texto, como `[Charmander]`. Veja [Sprites](#sprites).
+- **Sprites** aparecem como imagem no **Ghostty** ou **kitty**. Nos demais terminais (inclusive tmux e Herdr) são desenhados em pixel art (o Herdr mostra imagem com `CLAUDE_CODE_FORCE_TERMINAL_IMAGES=1`); o app desktop mostra um selo de texto, como `[Charmander]`. Veja [Sprites](#sprites).
 - **`curl`** e acesso de rede a `pokeapi.co` e `raw.githubusercontent.com`. Sprites e dados são baixados no primeiro uso e guardados em `~/.claude/plugins/data/pokemon/`.
 
 ## Começo rápido
