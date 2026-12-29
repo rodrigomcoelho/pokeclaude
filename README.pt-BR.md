@@ -170,6 +170,16 @@ Um selvagem não passa do nível do seu melhor Pokémon, e espécies fortes dema
 
 Onde o terminal não mostra imagens, o sprite é desenhado em pixel art com blocos coloridos. Fica melhor com cores de 24 bits: se parecerem desbotadas, inicie o Claude Code com `COLORTERM=truecolor`.
 
+### Herdr
+
+No Herdr o padrão é pixel art. Para ver imagens, defina `CLAUDE_CODE_FORCE_TERMINAL_IMAGES=1` antes de abrir o Claude Code. No fish, para valer só dentro do Herdr:
+
+```fish
+echo 'set -q HC_TERMINAL_ID; and set -gx CLAUDE_CODE_FORCE_TERMINAL_IMAGES 1' >> ~/.config/fish/config.fish
+```
+
+Depois, abra um painel novo.
+
 | Variável de ambiente | Valores | O que faz |
 |---|---|---|
 | `POKEMON_SPRITE` | `image` \| `pixel` \| `text` | Força o modo de desenho |
